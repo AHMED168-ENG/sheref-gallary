@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>النجار المحترف - أثاث خشبي فاخر مصنوع بحرفية عالية</title>
+    <meta
+      name="description"
+      content="نصنع أجود أنواع الأثاث الخشبي بحرفية عالية وخبرة 15+ عام. غرف نوم، صالات، مكاتب - جودة مضمونة وأسعار تنافسية"
+    />
+    <meta
+      name="keywords"
+      content="نجار, أثاث خشبي, غرف نوم, صالات, مكاتب, نجارة, أثاث فاخر, القاهرة"
+    />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="النجار المحترف - أثاث خشبي فاخر" />
+    <meta
+      property="og:description"
+      content="نصنع أجود أنواع الأثاث الخشبي بحرفية عالية وخبرة 15+ عام"
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="header-content">
+          <!-- Logo -->
+          <div class="logo">
+            <h1>شريف شهاب</h1>
+          </div>
+
+          <!-- Desktop Navigation -->
+          <nav class="nav-desktop">
+            <a href="#home">الرئيسية</a>
+            <a href="#products">منتجاتنا</a>
+            <a href="#about">عن النجار</a>
+            <a href="#contact">تواصل معنا</a>
+          </nav>
+
+          <!-- Action Buttons -->
+          <div class="header-actions">
+            <button class="btn-whatsapp" onclick="openWhatsApp()">
+              <i class="fab fa-whatsapp"></i>
+              واتساب
+            </button>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+              <i class="fas fa-bars" id="menu-icon"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav class="nav-mobile" id="mobile-nav">
+          <a href="#home" onclick="closeMobileMenu()">الرئيسية</a>
+          <a href="#products" onclick="closeMobileMenu()">منتجاتنا</a>
+          <a href="#about" onclick="closeMobileMenu()">عن النجار</a>
+          <a href="#contact" onclick="closeMobileMenu()">تواصل معنا</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-background">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h2 class="hero-title">
+              <span class="hero-title-1">صناعة الأثاث</span>
+              <span class="hero-title-2">بالحرفية العالية</span>
+            </h2>
+            <p class="hero-description">
+              نصنع لك أجود أنواع الأثاث الخشبي بأيدي حرفية ماهرة وخبرة تزيد عن
+              15 عام في عالم النجارة والتصميم
+            </p>
+            <div class="hero-buttons">
+              <button class="btn-primary" onclick="scrollToProducts()">
+                اطلع على منتجاتنا
+              </button>
+              <button class="btn-outline" onclick="openWhatsApp()">
+                <i class="fab fa-whatsapp"></i>
+                تواصل عبر واتساب
+              </button>
+            </div>
+
+            <!-- Stats -->
+            <div class="hero-stats">
+              <div class="stat-item">
+                <div class="stat-icon">
+                  <i class="fas fa-award"></i>
+                </div>
+                <div class="stat-number">15+</div>
+                <div class="stat-label">سنة خبرة</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-icon">
+                  <i class="fas fa-users"></i>
+                </div>
+                <div class="stat-number">500+</div>
+                <div class="stat-label">عميل راضي</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-icon">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">خدمة العملاء</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-info">
+            <div class="info-card">
+              <h3>لماذا تختارنا؟</h3>
+              <ul>
+                <li>خامات عالية الجودة مستوردة</li>
+                <li>تصميمات عصرية وكلاسيكية</li>
+                <li>ضمان شامل على جميع المنتجات</li>
+                <li>أسعار تنافسية وعروض مميزة</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>معرض منتجاتنا</h2>
+          <p>
+            اكتشف مجموعة متنوعة من الأثاث الخشبي المصنوع بعناية فائقة من أجود
+            أنواع الأخشاب
+          </p>
+        </div>
+
+        <!-- Category Filter -->
+        <div class="category-filter">
+          <button class="filter-btn active" data-category="all">
+            جميع المنتجات
+          </button>
+          <button class="filter-btn" data-category="bedroom">
+            <span>🛏️</span> غرف النوم
+          </button>
+          <button class="filter-btn" data-category="living">
+            <span>🛋️</span> غرف المعيشة
+          </button>
+          <button class="filter-btn" data-category="office">
+            <span>🏢</span> المكاتب
+          </button>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid" id="products-grid">
+          <!-- Products will be loaded here by JavaScript -->
+        </div>
+
+        <!-- Custom Design CTA -->
+        <div class="custom-design-cta">
+          <div class="cta-content">
+            <h3>لديك تصميم خاص في ذهنك؟</h3>
+            <p>نحن نصنع أثاث مخصص حسب احتياجاتك ومتطلباتك الخاصة</p>
+            <button class="btn-golden" onclick="openWhatsAppCustom()">
+              اطلب تصميم مخصص
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>عن النجار المحترف</h2>
+          <p>
+            نحن فريق من النجارين المحترفين نقدم خدمات صناعة الأثاث بأعلى معايير
+            الجودة والحرفية
+          </p>
+        </div>
+
+        <!-- Stats Grid -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-card-icon">
+              <i class="fas fa-award"></i>
+            </div>
+            <div class="stat-card-number">15+</div>
+            <div class="stat-card-label">سنة خبرة</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <div class="stat-card-number">500+</div>
+            <div class="stat-card-label">عميل راضي</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card-icon">
+              <i class="fas fa-clock"></i>
+            </div>
+            <div class="stat-card-number">24/7</div>
+            <div class="stat-card-label">خدمة العملاء</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card-icon">
+              <i class="fas fa-heart"></i>
+            </div>
+            <div class="stat-card-number">100%</div>
+            <div class="stat-card-label">رضا العملاء</div>
+          </div>
+        </div>
+
+        <!-- About Content -->
+        <div class="about-content">
+          <div class="about-text">
+            <h3>قصة النجارة والإبداع</h3>
+            <div class="about-paragraphs">
+              <p>
+                بدأت رحلتنا في عالم النجارة منذ أكثر من 15 عاماً بشغف حقيقي
+                لصناعة الأثاث الفاخر. نؤمن بأن كل قطعة أثاث يجب أن تحكي قصة
+                وتعكس شخصية صاحبها.
+              </p>
+              <p>
+                نحن نجمع بين التقنيات التقليدية العريقة والتصاميم العصرية لننتج
+                قطع أثاث تجمع بين الأصالة والحداثة، مصنوعة من أجود أنواع الأخشاب
+                الطبيعية.
+              </p>
+              <p>
+                فريقنا من النجارين المهرة يعمل بدقة وعناية فائقة لضمان حصولك على
+                قطع أثاث تدوم طويلاً وتحافظ على جمالها مع مرور الوقت.
+              </p>
+            </div>
+          </div>
+
+          <div class="vision-card">
+            <h4>رؤيتنا</h4>
+            <p>
+              "أن نكون الخيار الأول لكل من يبحث عن الأثاث الخشبي عالي الجودة،
+              ونساهم في تجميل البيوت المصرية بلمسة من الفن والإبداع."
+            </p>
+          </div>
+        </div>
+
+        <!-- Features -->
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-hammer"></i>
+            </div>
+            <h3>حرفية عالية</h3>
+            <p>نجارين محترفين بخبرة تزيد عن 15 عام في صناعة الأثاث الفاخر</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>ضمان شامل</h3>
+            <p>نقدم ضمان شامل على جميع منتجاتنا مع خدمة ما بعد البيع</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-heart"></i>
+            </div>
+            <h3>جودة مضمونة</h3>
+            <p>نستخدم أجود أنواع الأخشاب المحلية والمستوردة عالية الجودة</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>تواصل معنا</h2>
+          <p>
+            نحن هنا لخدمتك والإجابة على جميع استفساراتك. تواصل معنا بالطريقة
+            التي تناسبك
+          </p>
+        </div>
+
+        <div class="contact-content">
+          <!-- Contact Methods -->
+          <div class="contact-methods">
+            <h3>طرق التواصل</h3>
+            <div class="contact-cards">
+              <div class="contact-card whatsapp" onclick="openWhatsApp()">
+                <div class="contact-icon">
+                  <i class="fab fa-whatsapp"></i>
+                </div>
+                <div class="contact-info">
+                  <h4>واتساب</h4>
+                  <p>تواصل معنا فوراً</p>
+                </div>
+                <button class="contact-btn">ارسل رسالة</button>
+              </div>
+
+              <div class="contact-card phone" onclick="callPhone()">
+                <div class="contact-icon">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <div class="contact-info">
+                  <h4>اتصل بنا</h4>
+                  <p>+20 123 456 7890</p>
+                </div>
+                <button class="contact-btn">اتصل الآن</button>
+              </div>
+
+              <div class="contact-card email" onclick="sendEmail()">
+                <div class="contact-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="contact-info">
+                  <h4>البريد الإلكتروني</h4>
+                  <p>info@carpenter.com</p>
+                </div>
+                <button class="contact-btn">ارسل ايميل</button>
+              </div>
+            </div>
+
+            <!-- Business Hours -->
+            <div class="business-hours">
+              <h4><i class="fas fa-clock"></i> ساعات العمل</h4>
+              <div class="hours-list">
+                <div class="hour-item">
+                  <span>السبت - الخميس</span>
+                  <span>9:00 ص - 10:00 م</span>
+                </div>
+                <div class="hour-item">
+                  <span>الجمعة</span>
+                  <span>2:00 م - 10:00 م</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Location & Quick Contact -->
+          <div class="location-contact">
+            <!-- Location -->
+            <div class="location-card">
+              <h4><i class="fas fa-map-marker-alt"></i> موقعنا</h4>
+              <p>
+                شارع الحرفيين، المنطقة الصناعية<br />
+                القاهرة، مصر
+              </p>
+              <div class="map-placeholder">
+                <div class="map-content">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <p>خريطة الموقع</p>
+                  <small>اضغط للعرض في الخريطة</small>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick WhatsApp Contact -->
+            <div class="quick-whatsapp">
+              <i class="fab fa-whatsapp"></i>
+              <h3>تواصل سريع عبر واتساب</h3>
+              <p>احصل على رد فوري واستشارة مجانية حول احتياجاتك من الأثاث</p>
+              <button class="btn-whatsapp-large" onclick="openWhatsApp()">
+                <i class="fab fa-whatsapp"></i>
+                ابدأ المحادثة الآن
+              </button>
+            </div>
+
+            <!-- Social Media -->
+            <div class="social-media">
+              <h4>تابعنا على</h4>
+              <div class="social-buttons">
+                <button class="social-btn facebook">
+                  <i class="fab fa-facebook-f"></i>
+                  فيسبوك
+                </button>
+                <button class="social-btn whatsapp" onclick="openWhatsApp()">
+                  <i class="fab fa-whatsapp"></i>
+                  واتساب
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <!-- Company Info -->
+          <div class="footer-section">
+            <h3 class="footer-logo">النجار المحترف</h3>
+            <p>
+              نصنع أجود أنواع الأثاث الخشبي بحرفية عالية وخبرة تزيد عن 15 عام.
+              جودة مضمونة وتصاميم عصرية.
+            </p>
+            <div class="social-icons">
+              <button onclick="openWhatsApp()" class="social-icon whatsapp">
+                <i class="fab fa-whatsapp"></i>
+              </button>
+              <button class="social-icon facebook">
+                <i class="fab fa-facebook-f"></i>
+              </button>
+              <button class="social-icon instagram">
+                <i class="fab fa-instagram"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="footer-section">
+            <h4>روابط سريعة</h4>
+            <ul>
+              <li><a href="#home">الرئيسية</a></li>
+              <li><a href="#products">منتجاتنا</a></li>
+              <li><a href="#about">عن النجار</a></li>
+              <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+          </div>
+
+          <!-- Products -->
+          <div class="footer-section">
+            <h4>منتجاتنا</h4>
+            <ul class="products-list">
+              <li>🛏️ غرف النوم</li>
+              <li>🛋️ غرف المعيشة</li>
+              <li>🏢 أثاث المكاتب</li>
+              <li>🔨 تصاميم مخصصة</li>
+            </ul>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="footer-section">
+            <h4>معلومات التواصل</h4>
+            <div class="contact-list">
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <span>+20 123 456 7890</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>info@carpenter.com</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>شارع الحرفيين، المنطقة الصناعية<br />القاهرة، مصر</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+          <div class="footer-bottom-content">
+            <p>
+              &copy; <span id="current-year"></span> النجار المحترف. جميع الحقوق
+              محفوظة.
+            </p>
+            <div class="footer-links">
+              <a href="#">سياسة الخصوصية</a>
+              <a href="#">شروط الاستخدام</a>
+              <a href="#">سياسة الإرجاع</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Fixed WhatsApp Button -->
+    <div class="fixed-whatsapp" onclick="openWhatsApp()">
+      <i class="fab fa-whatsapp"></i>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
